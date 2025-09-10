@@ -4,9 +4,25 @@
   "type": "module",
   "main": "bot.js",
   "scripts": {
-    "start": "node bot.js"
+    "start": "node -r dotenv/config bot.js"
   },
   "engines": {
     "node": ">=20"
-  }
+  },
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "dotenv": "^17.2.2"
+  },
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/greenliptonek/warrior-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/greenliptonek/warrior-bot/issues"
+  },
+  "homepage": "https://github.com/greenliptonek/warrior-bot#readme"
 }
